@@ -1,4 +1,3 @@
-<p align="center">Welcome to the BossmodReborn wiki!</p>
 
 <h2 style="text-align: center; font-weight: bold; text-decoration: underline;">
   Want to learn how to make modules?
@@ -11,3 +10,10 @@
 
 <p align="center">
 <a href="https://github.com/JoeSparkx/BossmodReborn/wiki">Pop over to JoeSparkx Module making wiki</a></p>
+
+
+<h2 style="text-align: center; font-weight: bold; text-decoration: underline;">
+  How to use BMR?
+</h2>
+
+Work in progress
