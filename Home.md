@@ -1,5 +1,8 @@
-<Welcome to the BossmodReborn wiki!
+<p align="center">Welcome to the BossmodReborn wiki!</p>
 
+<h2 style="text-align: center; font-weight: bold; text-decoration: underline;">
+  Want to learn how to make modules?
+</h2>
 
 <p align="center">
 <a href="https://github.com/JoeSparkx/BossmodReborn/wiki">
